@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hydra</title>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+
+<style>
+    #side-bar {
+    transform: translateX(0);
+    transition: transform 0.3s ease-in-out;
+}
+
+#side-bar.active {
+    transform: translateX(100%); /* Slides out to the right */
+}
+</style>
+<body class="bg-[#211E2E] px-[5%]" >
+
+
+    <!-- mobile nav -->
+    <div class="block sm:hidden fixed top-10 right-5 z-50">
+        <img id="btn" class="cursor-pointer" src="images/Hamburger-Button.png" alt="">
+    </div>
+    <div class="bg-[#675e8b] rounded-tl-4xl rounded-bl-4xl h-[100vh] w-[270px] fixed right-0
+      top-0 z-40 hidden sm:hidden" id="side-bar">
+        <div>
+            <nav class="relative top-22 left-10 leading-24">
+                <ul class="  text-white text-[12px] ">
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">SERVICES</a></li>
+                    <li><a href="">TECHNOLOGIES</a></li>
+                    <li><a href="">HOW TO</a></li>
+                </ul>
+            </nav> 
+        </div>
+    </div>
+
+
+    <!-- nav bar -->
+    <header class=" py-8 flex justify-between " >
+
+        <div class="flex gap-x-4">
+            <div class="w-[80px]">
+                <img src="images/logo.png" alt="">
+            </div>
+            <div class="mt-6 w-[70px]" >
+                <img src="images/logo-name.png" alt="">
+            </div>
+        </div>
+
+        <nav>
+            <ul class=" sm:flex hidden gap-x-6 mt-8 text-white text-[12px] ">
+                <li><a href="">ABOUT</a></li>
+                <li><a href="">SERVICES</a></li>
+                <li><a href="">TECHNOLOGIES</a></li>
+                <li><a href="">HOW TO</a></li>
+            </ul>
+        </nav>
+
+        <div class="mt-6 md:flex hidden gap-x-6">
+            <button class=" text-amber-50 h-10 w-30 border-2 rounded-3xl cursor-pointer">Contact us</button>
+            <button class="bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] text-amber-50 h-10 w-30 border-2 rounded-3xl cursor-pointer">John Hydra</button>
+        </div>
+
+       
+        
+    </header>
+
+       
+                     <!-- section with girl with mask -->
+    <section class="flex flex-col-reverse items-center md:flex-row ">
+        <div class="flex flex-col items-center md:items-start w-full ">
+            <h1 class="text-[white] text-[35px] md:text-[46px] w-full text-center md:text-start pr-5 md:w-full md:pr-64 "> <span class="text-[#8176AF]">Dive</span> Into The Depths Of <span class="text-[#8176AF]">Virtual Reality</span></h1>
+            <p class="  text-[16px] text-[white] w-[43%] mt-5 hidden md:block">Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt ut labore et dolore 
+                nisl tincidunt eget. Lectus mauris eros in vitae .</p>
+            <div class="mt-10 flex gap-x-7 ">
+                <button class="bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] text-amber-50 h-10 w-40 text-[12px] border-2 rounded-3xl cursor-pointer">BUILD YOUR WORLD</button>
+                <img class="w-[41px] h-[33px] hidden md:block" src="images/short-arrow.png" alt="">
+            </div>
+        </div>
+
+
+       
+          <div class="w-[70%]">
+            <div class="relative bottom-52">
+                <img class="absolute top-50 left-[18%] -z-1" src="images/Vector 1.png" alt="">
+                <img class="absolute top-0 -z-1" src="images/Vector 2.png" alt="">
+                <img class="absolute top-90 left-8 -z-1" src="images/Vector 3.png" alt="">
+            </div> 
+
+            <img class="relative" src="images/Mask group.png" alt="">
+        </div> 
+    </section>
+
+               <!-- section with radial bg with phone email -->
+    <section class="pt-30  ">
+        <div class="px-6 relative flex w-[95%] h-[150px] justify-between bg-radial from bg-[#3A3456F2] from-15% to-[#211E2E] rounded-full ">
+
+               <!-- side buttons  -->
+            <div class="block sm:hidden absolute top-[40%] left-1">
+                <img src="images/left circle - Copy.png" alt="">
+            </div>
+            <div class="block sm:hidden absolute top-[40%] right-1">
+                <img src="images/right circle.png" alt="">
+            </div>
+            <!-- end of side button -->
+
+            <div class=" flex  justify-center items-center pl-5">
+                <div class="">
+                    <img  src="images/Page-1.png" alt="">
+                </div>
+                <div class="ml-6">
+                    <h1 class="text-white text-xl font-black">Pay Us a Visit</h1>
+                    <p class="text-white ">Union St, Seattle, WA 98101, United States</p>
+                </div>
+
+                <div class="hidden sm:block h-[100px] w-[2px] bg-[#C0B7E854] relative bottom-0 ml-14">
+
+                </div>
+            </div>
+
+            <div class=" hidden sm:flex  justify-center items-center pl-5">
+                <div class="">
+                    <img  src="images/phone icon.png" alt="">
+                </div>
+                <div class="ml-6">
+                    <h1 class="text-white text-xl font-black">Give Us A call</h1>
+                    <p class="text-white ">(110) 1111-1010</p>
+                </div>
+
+                <div class="hidden lg:block h-[100px] w-[2px] bg-[#C0B7E854] relative bottom-0 ml-20">
+
+                </div>
+            </div>
+
+            <div class=" hidden lg:flex gap-5 justify-center items-center pl-5 ">
+                <div class="size-10">
+                    <img  src="images/Email icon.png" alt="">
+                </div>
+                <div>
+                    <h1 class="text-white text-xl font-black">Send Us a Message</h1>
+                    <p class="text-white ">Contact@HydraVTech.com</p>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+                   <!-- introduction to hydra with long arrow -->
+    <section class="mt-20">
+        <div class="flex  justify-center gap-x-26 ">
+            <div class="flex">
+                <div class="text-center md:text-start">
+                    <h1 class="text-[36px] font-bold text-white">INTRODUCTION</h1>
+                    <p class="text-[36px] font-light text-white">TO HYDRA VR</p>
+                </div>
+                <div class="mt-9 hidden md:block">
+                    <img src="images/long arrow.png" alt="">
+                </div>
+            </div>
+
+            <div class="w-150 hidden md:block">
+                <p class="text-white ">Vitae sapien pellentesque habitant morbi tristique senectus et netus et.
+                     Feugiat 
+                    nibh sed pulvinar proin gravida hendrerit lectus. Mi sit amet mauris commodo 
+                    quis imperdiet massa tincidunt nunc. Viverra aliquet eget sit amet tellus. Ornare 
+                    lectus sit amet est placerat in. Lectus magna fringilla urna porttitor rhoncus vitae.</p>
+            </div>
+        </div>
+    </section>
+
+        <div class="absolute hidden lg::block">
+           <img class="" src="images/Vector 7.png" alt="">
+           <img class="" src="images/Vector 8.png" alt="">
+        </div> 
+
+                   <!-- boy with mask section -->
+        <section class="flex flex-col md:flex-row  justify-center gap-x-26 mt-20">
+        
+                <img class=" z-20 " src="images/Mask group (1).png" alt="">
+            
+
+            <div class="text-white md:w-[530px]">
+                <h1 class="text-[36px] hidden md:block  font-semibold">ABOUT</h1>
+                <h3 class="text-[36px] hidden md:block font-extralight">HYDRA VR</h3>
+                <p class=" text-[16px]  font-light mt-8 ">Eget mi proin sed libero enim sed faucibus turpis. Nisl rhoncus mattis rhoncus 
+                    urna neque viverra justo. Vivamus at augue eget arcu dictum. Ultrices gravida 
+                    dictum fusce ut placerat orci. Aenean et tortor at risus viverra adipiscing at in. 
+                    Mattis aliquam faucibus purus in massa. Est placerat in egestas erat imperdiet 
+                    sed. Consequat semper viverra nam libero justo laoreet sit amet. Aliquam 
+                    etiam erat velit scelerisque in dictum non consectetur a. Laoreet sit amet 
+                    cursus sit amet. Vel eros donec ac odio tempor orci dapibus. Sem nulla pha
+                    retra diam sit amet nisl suscipit adipiscing bibendum. Leo a diam sollicitudi
+                    n tempor.</p>
+                    <div class="flex justify-center md:justify-start">
+                        <button class="bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] text-amber-50 h-10 w-40  text-[12px]   rounded-3xl cursor-pointer mt-6">Lets Get In Touch</button>
+                    </div>
+                   
+            </div>
+        </section>
+
+                   <!-- why build with hydra with long arrow -->
+        <section class="mt-20">
+            <div class="flex flex-col md:flex-row justify-center gap-x-26">
+                <div class="flex justify-center md:justify-start">
+                    <div class="text-center md:text-start">
+                        <h1 class="text-[36px] font-bold text-white">WHY BUILD</h1>
+                        <p class="text-[36px] font-light text-white">WITH HYDRA</p>
+                    </div>
+                    <div class="mt-9 hidden md:block">
+                        <img src="images/long arrow.png" alt="">
+                    </div>
+                </div>
+    
+                <div class="w-150 ">
+                    <p class="text-white  hidden md:block">Vitae sapien pellentesque habitant morbi tristique senectus et netus et.
+                         Feugiat 
+                        nibh sed pulvinar proin gravida hendrerit lectus. Mi sit amet mauris commodo 
+                        quis imperdiet massa tincidunt nunc. Viverra aliquet eget sit amet tellus. Ornare 
+                        lectus sit amet est placerat in. Lectus magna fringilla urna porttitor rhoncus vitae.</p>
+                </div>
+            </div>
+        </section>
+
+
+          <section class=" hidden md:block relative left-16 top-40 ">
+              <div class=" absolute ">
+              <img class=" " src="images/Vector 14.png" alt="">
+              </div>
+          </section>
+           
+
+          <!-- section with 4 cards -->
+        <section class="mt-16 flex  justify-center  relative">
+            <div class=" lg:flex justify-between gap-x-6 md:grid md:grid-cols-2 md:gap-y-9">
+                <!-- side buttons  -->
+                <div  class="block sm:hidden h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-6 px-6 absolute top-[25%] -ml-9 ">
+                    <img class="" src="images/shape - left.png" alt="">
+                </div>
+                <div  class="block sm:hidden h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-6 px-7 absolute top-[25%] ml-62">
+                    <img class="" src="images/shape - right.png" alt="">
+                </div>
+                <!-- end -->
+
+
+                <div>
+                    <div class="h-[480px]  w-[290px]  bg-radial from bg-[#433D60] from-10% to-[#211E2E] px-14 py-6 rounded-4xl ">
+                        <div>
+                           <img class="h-[150px] w-[150px] rounded-full border-[14px] border-black/30" src="images/simulation.png" alt="">
+                       </div> 
+                       <p class="text-white ml-2 mt-4 text-[24px] font-bold ">SIMULATION</p>
+                       <hr class="bg-gray-500 border-none  h-[2px] mt-8">
+                       <p class="text-[12px] text-white w-[250px] relative right-8 mt-8">Vitae sapien pellentesque habitant morbi
+                           nunc. Viverra aliquet  porttitor rhoncus 
+                           libero justo laoreet sit amet vitae.</p>
+                           <button class="mt-7 bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] border-none h-10 w-40 text-[12px] border-2 rounded-3xl cursor-pointer">TRY IT NOW</button>
+                   </div>
+                </div>
+
+                <div class="hidden sm:block">
+                    <div class="h-[480px]  w-[290px]  bg-radial from bg-[#433D60] from-10% to-[#211E2E] px-14 py-6 rounded-4xl ">
+                        <div>
+                           <img class="h-[150px] w-[150px] rounded-full border-[14px] border-black/30" src="images/education.png" alt="">
+                       </div> 
+                       <p class="text-white ml-2 mt-4 text-[24px] font-bold ">EDUCATION</p>
+                       <hr class="bg-gray-500 border-none  h-[2px] mt-8">
+                       <p class="text-[12px] text-white w-[250px] relative right-8 mt-8">Vitae sapien pellentesque habitant morbi
+                           nunc. Viverra aliquet  porttitor rhoncus 
+                           libero justo laoreet sit amet vitae.</p>
+                           <button class="mt-7 bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] border-none h-10 w-40 text-[12px] border-2 rounded-3xl cursor-pointer">TRY IT NOW</button>
+                   </div>
+                </div>
+
+                <div class="hidden sm:block">
+                    <div class="h-[480px]  w-[290px]  bg-radial from bg-[#433D60] from-10% to-[#211E2E] px-14 py-6 rounded-4xl ">
+                        <div>
+                           <img class="h-[150px] w-[150px] rounded-full border-[14px] border-black/30" src="images/self care.png" alt="">
+                       </div> 
+                       <p class="text-white ml-2 mt-4 text-[24px] font-bold ">SELF-CARE</p>
+                       <hr class="bg-gray-500 border-none  h-[2px] mt-8">
+                       <p class="text-[12px] text-white w-[250px] relative right-8 mt-8">Vitae sapien pellentesque habitant morbi
+                           nunc. Viverra aliquet  porttitor rhoncus 
+                           libero justo laoreet sit amet vitae.</p>
+                           <button class="mt-7 bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] border-none h-10 w-40 text-[12px] border-2 rounded-3xl cursor-pointer">TRY IT NOW</button>
+                   </div>
+                </div>
+
+                <div class="hidden sm:block">
+                    <div class="h-[480px]  w-[290px]  bg-radial from bg-[#433D60] from-10% to-[#211E2E] px-14 py-6 rounded-4xl ">
+                        <div>
+                           <img class="h-[150px] w-[150px] rounded-full border-[14px] border-black/30" src="images/ourdoor.png" alt="">
+                       </div> 
+                       <p class="text-white ml-2 mt-4 text-[24px] font-bold ">OUTDOOR</p>
+                       <hr class="bg-gray-500 border-none  h-[2px] mt-8">
+                       <p class="text-[12px] text-white w-[250px] relative right-8 mt-8">Vitae sapien pellentesque habitant morbi
+                           nunc. Viverra aliquet  porttitor rhoncus 
+                           libero justo laoreet sit amet vitae.</p>
+                           <button class="mt-7 bg-gradient-to-r from-[#8176AF] to-[#C0B7E8] border-none h-10 w-40 text-[12px] border-2 rounded-3xl cursor-pointer">TRY IT NOW</button>
+                   </div>
+                </div>
+            </div>
+            
+        </section>
+
+              <!-- radial bg img technologies and hardware section -->
+
+                    <section class="relative mt-10">
+                <div class="w-full flex justify-center  ">
+                    <img class="rounded-full relative " src="images/technologies and hawrdware.png" alt="">
+                </div>
+
+                <div class=" absolute text-center  flex-col justify-center items-center w-full top-[20%] text-white">
+                    <h1 class="text-[20px]  md:text-[30px] font-bold ">TECHNOLOGIES & HARDWARE</h1>
+                        <p class="text-[20px]  md:text-[30px] font-light">USED BY HYDRA VR.</p>
+                </div>
+
+                <div  class="hidden md:block h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-8 px-7 absolute bottom-[-10px] left-1/2 transform -translate-x-1/2">
+                    <img class="" src="images/shape.png" alt="">
+                </div>
+                    </section>
+             
+      
+                    <!-- four logos -->
+               <section class="mt-14">
+            <div class="flex justify-center gap-x-16">
+
+                <!-- side buttons  -->
+                <div  class="block sm:hidden h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-6 px-6 absolute mt-[100px] -ml-[330px]">
+                    <img class="" src="images/shape - left.png" alt="">
+                </div>
+                <div  class="block sm:hidden h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-6 px-7 absolute mt-[100px] ml-[330px]">
+                    <img class="" src="images/shape - right.png" alt="">
+                </div>
+                <!-- side buttons end -->
+
+
+
+                <img class="hidden md:block"  src="images/unreal.png" alt="" >
+                <img class="hidden md:block" src="images/unity.png" alt="">
+                <img class="hidden md:block" src="images/oculus.png" alt="">
+                <img src="images/vive.png" alt="">
+            </div>
+              </section> 
+      
+              <!-- how we build with hydra with long arrow -->
+              <section>
+            <div class="flex flex-col md:flex-row justify-center gap-x-26 mt-10">
+                <div class="flex justify-center md:justify-start text-center md:text-start">
+                    <div class="">
+                        <h1 class="text-[36px] font-bold text-white">HOW WE BUILD</h1>
+                        <p class="text-[36px] font-light text-white">WITH HYDRA VR</p>
+                    </div>
+                    <div class="mt-9 hidden md:block">
+                        <img src="images/long arrow.png" alt="">
+                    </div>
+                </div>
+    
+                <div class="w-150 hidden md:block ">
+                    <p class="text-white  ">Vitae sapien pellentesque habitant morbi tristique senectus et netus et.
+                         Feugiat 
+                        nibh sed pulvinar proin gravida hendrerit lectus. Mi sit amet mauris commodo 
+                        quis imperdiet massa tincidunt nunc. Viverra aliquet eget sit amet tellus. Ornare 
+                        lectus sit amet est placerat in. Lectus magna fringilla urna porttitor rhoncus vitae.</p>
+                </div>
+            </div>
+              </section>
+      
+                  <!-- section with numbered circles -->
+             <section class="mt-44  md:mt-38">
+                <img class="hidden md:block" src="images/Vector 15.png" alt="">
+                <div class="flex justify-center gap-x-16 relative bottom-30">
+
+                    <!-- side buttons  -->
+                <div  class="block sm:hidden h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-6 px-6 absolute mt-[180px] -ml-[330px]">
+                    <img class="" src="images/shape - left.png" alt="">
+                </div>
+                <div  class="block sm:hidden h-18 w-18 bg-[#8176AF] from-15% to-[#C0B7E8] rounded-full text-center pt-6 px-7 absolute mt-[180px] ml-[330px]">
+                    <img class="" src="images/shape - right.png" alt="">
+                </div>
+                <!-- side buttons end -->
+
+
+
+                    <div class="">
+                        <div class="relative h-[159px] w-[159px] bg-gradient-to-r from-[#8176AF] to-[#C0B7E8]
+                         rounded-full flex items-center justify-center outline-16 outline-black/20">
+                            <h1 class="text-[#343045] text-[63px] font-bold">01</h1>
+                        </div>
+        
+                        <div class="flex mt-4 gap-4 ">
+                            <div class="hidden md:block"><img src="images/short-arrow.png" alt=""></div>
+                            <div>
+                                <p class="text-white text-[24px] text-center md:text-left font-bold w-45 ">3D Conception
+                                    & Design</p>
+                            </div>
+                        </div>
+                    </div>
+    
+    
+                    <div class="hidden md:block">
+                        <div class="relative h-[159px] w-[159px] bg-gradient-to-r from-[#8176AF] to-[#C0B7E8]
+                         rounded-full flex items-center justify-center outline-16 outline-black/20">
+                            <h1 class="text-[#343045] text-[63px] font-bold">02</h1>
+                        </div>
+        
+                        <div class="flex mt-4 gap-4">
+                            <div><img src="images/short-arrow.png" alt=""></div>
+                            <div>
+                                <p class="text-white text-[24px] font-bold w-45 ">Interaction
+                                    Design</p>
+                            </div>
+                        </div>
+                    </div>
+    
+    
+                    <div class="hidden md:block">
+                        <div class="relative h-[159px] w-[159px] bg-gradient-to-r from-[#8176AF] to-[#C0B7E8]
+                         rounded-full flex items-center justify-center outline-16 outline-black/20">
+                            <h1 class="text-[#343045] text-[63px] font-bold">03</h1>
+                        </div>
+        
+                        <div class="flex mt-4 gap-4">
+                            <div><img src="images/short-arrow.png" alt=""></div>
+                            <div>
+                                <p class="text-white text-[24px] font-bold w-35 ">VR World
+                                    User Testing</p>
+                            </div>
+                        </div>
+                    </div>
+    
+    
+                    <div class="hidden md:block">
+                        <div class="relative h-[159px] w-[159px] bg-gradient-to-r from-[#8176AF] to-[#C0B7E8]
+                         rounded-full flex items-center justify-center outline-16 outline-black/20">
+                            <h1 class="text-[#343045] text-[63px] font-bold">04</h1>
+                        </div>
+        
+                        <div class="flex mt-4 gap-4">
+                            <div><img src="images/short-arrow.png" alt=""></div>
+                            <div>
+                                <p class="text-white text-[24px] font-bold w-45 ">Hydra VR
+                                    Deploy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+
+       <section class="relative left-6">
+        <div class="absolute top-325 -z-10 md:top-200  ">
+            <img src="images/Vector 19.png" alt="">
+            <img src="images/Vector 18.png" alt=""> 
+        </div>
+       </section>
+        <!-- section with the form -->
+        <section class="">
+            <form class=" w-full h-[1220px] md:h-[1000px] rounded-[100px] pt-15 
+            bg-radial from bg-[#403A5F] from-1% to-[#0f0d14]  
+              ">
+              <div class="text-center">
+                <h1 class="text-white text-[36px] font-bold">JOHN HYDRA</h1>
+                <hr class="h-[3px]  mx-[28%] text-center bg-[#8176AF] mt-6">
+                <p class="text-[36px] px-25 mt-6 text-white font-light">Let’s Build Your VR Experience</p>
+            </div>
+
+            <div class="mt-10 text-center ">
+                <input class=" w-3/4 md:w-[500px] h-[72px] border-2
+                 outline-none border-white  rounded-[40px] pl-10 text-white" type="text " placeholder="First Name">
+                 <input class="ml-3 mt-5 md:mt-0 w-3/4 md:w-[500px] h-[72px] border-2
+                 outline-none border-white  rounded-[40px] pl-10 text-white" type="text " placeholder="Last Name">
+            </div>
+
+            <div class="mt-10 text-center ">
+                <input class="w-3/4 md:w-[500px] h-[72px] border-2
+                 outline-none border-white  rounded-[40px] pl-10 text-white" type="text " placeholder="Email">
+                 <input class="ml-3 mt-5 md:mt-0 w-3/4 md:w-[500px] h-[72px] border-2
+                 outline-none border-white  rounded-[40px] pl-10 text-white" type="text " placeholder="Phone Number">
+            </div>
+
+            <div class="mt-10 text-center ">
+                <input class="w-3/4 md:w-[85%] h-[72px] border-2
+                 outline-none border-white  rounded-[40px] pl-10 text-white" type="text " placeholder="Email">  
+            </div>
+
+
+            <div class="mt-10 text-center ">
+                <textarea class="w-3/4 md:w-[85%] h-[210px] border-2
+                outline-none border-white  rounded-[40px] pl-10 pt-5 text-white" type="text " placeholder="Email"></textarea>
+            </div>
+
+            <div class=" mt-3 md:mt-16 text-center">
+                <button class="bg-gradient-to-r from-[#8176AF] to-[#C0B7E8]  h-10 w-40 text-[12px] uppercase rounded-3xl cursor-pointer">Send to hydra</button>
+             </div>
+            </form>   
+        </section>
+
+
+            <footer class="mt-10 md:mt-30 flex flex-col items-center md:flex-row justify-center gap-x-24 ">
+                <div class="flex gap-x-6 ">
+                    <img src="images/Frame (2).png" alt="">
+                    <div class="hidden md:block h-[150px] w-[2px] bg-[#C0B7E854] ">
+    
+                    </div>
+                </div>
+
+                <div>
+                    <ul class="text-white space-y-4 text-[16px] font-bold hidden md:block">
+                        <li>ABOUT</li>
+                        <li>SERVICES</li>
+                        <li>TECHNOLOGIES</li>
+                        <li>HOW TO</li>
+                        <li>JOIN HYDRA</li>
+                    </ul>
+                </div>
+                <div class="h-[150px] w-[2px] bg-[#C0B7E854] relative left-4 hidden md:block">
+
+                </div>
+
+                <div class=" flex">
+                    <div>
+                        <ul class="text-white space-y-4 text-[16px] font-bold hidden md:block">
+                            <li>F.A.Q</li>
+                            <li>SITEMAP</li>
+                            <li>CONDITIONS</li>
+                            <li>LICENSES</li>
+                        </ul>
+                    </div>
+                    <div class="h-[150px] w-[2px] bg-[#C0B7E854] relative left-4 hidden md:block">
+
+                    </div>
+                </div>
+
+                <div class="flex flex-col text-center md:text-start mt-14 md:mt-0">
+                    <p class="text-[16px] font-bold text-white">SOCIALIZE WITH HYDRA</p>
+                    <div class="flex gap-4 mt-14 md:mt-5 ">
+                        <a href=""><img src="images/facebook.png" alt=""></a>
+                        <a href=""><img src="images/twitter.png" alt=""></a>
+                        <a href=""><img src="images/linkedin.png" alt=""></a>
+                        <a href=""><img src="images/youtube.png" alt=""></a>
+                        <a href=""><img src="images/instagram.png" alt=""></a>
+                        <a href=""><img src="images/pinterest.png" alt=""></a>
+                    </div>
+                    <div class="mt-14 md:mt-0">
+                        <button class="bg-gradient-to-r from-[#8176AF] to-[#C0B7E8]  h-10 w-40 text-[12px] uppercase rounded-3xl cursor-pointer mt-5">Send to hydra</button>
+                    </div>
+                </div>
+            </footer>
+
+            <div class="mt-11 "> 
+                <div class="text-center  px-20 md:pr-0">
+                    <p class="text-white">2023 © HYDRA LANDING PAGE - BY ZINE. E. FALOUTI  ALL RIGHTS RESERVED </p>
+                </div>
+            </div>
+            
+
+        
+    
+
+
+
+  <script src="main.js"></script>          
+</body>
+</html>
